@@ -25,17 +25,16 @@
 - **Bachelor in Computer Sciences**, University of Computer Sciences. Havana, Cuba. — <small>2008 - 2013</small>
 
 ## Key Skills and Competencies
-- **Testing Methodologies**: Functional, Regression, End-to-End, Exploratory Testing, Mobile Testing
+- **Test Automation**: Playwright framework
 
-- **Test Automation**: Playwright for UI testing and API testing
-- **Programming Languages**: JavaScript
+- **Programming Languages**: JavaScript, TypeScript
 - **API Testing**: Postman, Swagger
 - **Version Control**: Git
 - **CI/CD Tools**: GitHub Actions
-- **Defect Management**: JIRA
-- **Test Case Management**: Zephyr, TestRail
+- **Defect Management**: Jira
+- **Test Case Management**: Zephyr, Xray
 - **SDLC Knowledge**: Agile, Scrum
-- **Soft Skills**: Detail-oriented, resourceful, goal-driven, strong communication skills
+- **Skills**: Detail-oriented, resourceful, goal-driven, strong communication skills
 
 ## Certifications
 - **ISTQB Certified Tester Foundation Level** (CTFL) v4.0 — <small>May, 2026</small> [Credential](https://app.skillsclub.com/credential/297474-70fd5197c777c791ae69f8e90755aaa3961d47d16a221430a496f817f5a48a49)
