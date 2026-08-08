@@ -14,7 +14,7 @@
 - Conducted technical interviews for QA Automation and Manual QA candidates.
 
 
-> [International Security Networks](https://isnsecurity.com/) — QA Automation Tester (<small>2022 - 2025</small>)
+> [International Security Networks](https://isnsecurity.com/) — QA Automation Tester (<small>2023 - 2025</small>)
 - Experience in Software Quality Assurance, mainly focused on Smoke, Functional, System Integration, Regression and User Acceptance Testing of applications.
 
 - Identified automation scenarios and optimize repetitive test coverage.
