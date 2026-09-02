@@ -1,6 +1,7 @@
 # Employment History
 
-> [SmartBarrel](https://smartbarrel.io/) — QA Automation Engineer (<small>2025 - Present</small>)
+> <a href="https://smartbarrel.io/" target="_blank">SmartBarrel</a> — QA Automation Engineer (<small>2025 - Present</small>)
+
 - Developed from scratch and maintained automated test scripts using JavaScript and Playwright, to validate critical user workflows and achieving a significant reduction in manual testing time.
 
 - Integrated automated test execution into GitHub Actions, supporting CI/CD to automate testing processes, resulting in faster feedback loops and increased deployment frequency.
@@ -14,7 +15,7 @@
 - Conducted technical interviews for QA Automation and Manual QA candidates.
 
 
-> [International Security Networks](https://isnsecurity.com/) — QA Automation Tester (<small>2023 - 2025</small>)
+> <a href="https://isnsecurity.com/" target="_blank">International Security Networks</a> — QA Automation Tester (<small>2023 - 2025</small>)
 - Experience in Software Quality Assurance, mainly focused on Smoke, Functional, System Integration, Regression and User Acceptance Testing of applications.
 
 - Identified automation scenarios and optimize repetitive test coverage.
@@ -27,7 +28,7 @@
 - Proficient in using JIRA for managing test cases and test suites, tracking bugs and linking test cases to requirements.
 - Experience in manual testing for Android and iOS mobile applications.
 
-> [International Security Networks](https://isnsecurity.com/) — Freelance QA Manual Tester. (<small>2020 - 2022</small>)
+> <a href="https://isnsecurity.com/" target="_blank">International Security Networks</a> — Freelance QA Manual Tester (<small>2020 - 2022</small>)
 - Conducted System Integration Testing (SIT) to validate the interaction between the system under test, external services, and other systems, ensuring seamless integration within environments closely resembling production setups.
 
 - Conducted User Acceptance Testing (UAT)  and validated system functionality against customer requirements.
@@ -37,7 +38,7 @@
 - Analyzed Software Requirement Specifications (SRS) and User Stories to develop test plans, test strategies, test cases, and test summary reports for end-to-end functional testing.
 - Applied black-box and experience-based testing techniques to define test conditions, identify coverage items, and determine appropriate test data.
 
-> [University of Computer Sciences](https://www.uci.cu/) — Software Test Engineer . (<small>2013 - 2020</small>)
+> <a href="https://www.uci.cu/" target="_blank">University of Computer Sciences</a> — Software Test Engineer (<small>2013 - 2020</small>)
 - Conducted requirement gathering in close collaboration with clients, ensuring a clear understanding of their needs.
 
 - Identified and classified Functional, Non-functional, and Technical requirements of the system.
