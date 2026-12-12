@@ -28,7 +28,7 @@
 - Proficient in using JIRA for managing test cases and test suites, tracking bugs and linking test cases to requirements.
 - Experience in manual testing for Android and iOS mobile applications.
 
-> <a href="https://isnsecurity.com/" target="_blank">International Security Networks</a> — Freelance QA Manual Tester (<small>2020 - 2022</small>)
+> <a href="https://isnsecurity.com/" target="_blank">International Security Networks</a> — Freelance QA Manual Tester (<small>2019 - 2021</small>)
 - Conducted System Integration Testing (SIT) to validate the interaction between the system under test, external services, and other systems, ensuring seamless integration within environments closely resembling production setups.
 
 - Conducted User Acceptance Testing (UAT)  and validated system functionality against customer requirements.
@@ -38,7 +38,7 @@
 - Analyzed Software Requirement Specifications (SRS) and User Stories to develop test plans, test strategies, test cases, and test summary reports for end-to-end functional testing.
 - Applied black-box and experience-based testing techniques to define test conditions, identify coverage items, and determine appropriate test data.
 
-> <a href="https://www.uci.cu/" target="_blank">University of Computer Sciences</a> — Software Test Engineer (<small>2013 - 2020</small>)
+> <a href="https://www.uci.cu/" target="_blank">University of Computer Sciences</a> — Software Test Engineer (<small>2013 - 2019</small>)
 - Conducted requirement gathering in close collaboration with clients, ensuring a clear understanding of their needs.
 
 - Identified and classified Functional, Non-functional, and Technical requirements of the system.
